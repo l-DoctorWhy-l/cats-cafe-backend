@@ -1,0 +1,19 @@
+ktor:
+  deployment:
+    port: 8080
+  application:
+    modules:
+      - ru.kvartalovea.catscafe.ApplicationKt.module
+
+jwt:
+  secret: "change-me-in-production"
+  issuer: "cats-cafe-backend"
+  audience: "cats-cafe-android"
+  realm: "Cats Cafe"
+  expiresInMs: 86400000
+
+database:
+  url: "jdbc:mysql://127.0.0.1:3306/catscafe?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true"
+  user: "root"
+  password: "123"
+  driver: "com.mysql.cj.jdbc.Driver"
